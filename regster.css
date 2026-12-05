@@ -1,0 +1,18 @@
+.container{
+    background-color: aquamarine;
+    min-height: 1000px;
+    
+}
+#email{
+padding: 20px 200px 50px  100px;
+margin: 100px 200px 30px 20px ;
+}
+phone{
+    margin: 300px 400px 80px 100px;
+    padding-left: 200px;
+}
+th{
+    font-weight: bold;
+    font-size: larger;
+    border-collapse: collapse;
+}
